@@ -54,11 +54,11 @@ const GiftInput = ({onSubmit, edit}) => {
 
     <h2 style = {{color: "#1d2b21"}}>
         {edit ? 'Edit' : 'Add a new wish'}</h2>
-    <input value={name} type="text" placeholder="Kid's name" onChange={e => setName(e.target.value)} />
-    <input value={gift} placeholder="Gift" onChange={e => setGift(e.target.value)}/>
-    <input value={location} placeholder="Location" onChange={e => setLocation(e.target.value)}/>
+    <input required value={name} type="text" placeholder="Kid's name" onChange={e => setName(e.target.value)} />
+    <input required value={gift} placeholder="Gift" onChange={e => setGift(e.target.value)}/>
+    <input required value={location} placeholder="Location" onChange={e => setLocation(e.target.value)}/>
 
-    <select name="priority" value={priority} onChange={e => setPriority(e.target.value)}>
+    <select required name="priority" value={priority} onChange={e => setPriority(e.target.value)}>
         <option value="" default disabled >Choose priority </option>
         <option value="high">High</option>
         <option value="medium">Medium</option>
