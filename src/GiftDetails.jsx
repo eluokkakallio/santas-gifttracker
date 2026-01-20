@@ -12,7 +12,9 @@ const GiftDetails = ({gift, onDelete, onEdit}) => {
         padding: "10px",
         borderRadius: "10px",
         listStyleType: "none",
-        backgroundColor: "#f0e68c",
+        backgroundColor:
+        gift.priority == "high" ? "#db3232":
+        "#f0e68c",
         width: "60%"
       }} >
       <h2>{gift.name} wishes {gift.gift}</h2>
