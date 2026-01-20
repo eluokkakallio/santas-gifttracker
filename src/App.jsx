@@ -27,7 +27,7 @@ function App() {
       setGifts(currentGifts)
     } else {
       gift.id = crypto.randomUUID(),
-      setGifts([...gifts, gift])
+      setGifts([gift, ...gifts])
     }
 
     setEditGift(null);
